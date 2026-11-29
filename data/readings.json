@@ -6479,9 +6479,26 @@
   {
     "date": "2026-11-27",
     "date_basis": "stated",
+    "total": {
+      "percent": 25
+    },
     "reservoirs": {
       "mare-aux-vacoas": {
         "percent": 54
+      },
+      "bagatelle": {
+        "percent": 45.1
+      },
+      "la-ferme": {
+        "percent": 26.6,
+        "volume_mm3": 3.06
+      }
+    },
+    "last_year": {
+      "reservoirs": {
+        "bagatelle": {
+          "percent": 78.7
+        }
       }
     },
     "sources": [
@@ -6489,6 +6506,38 @@
         "name": "Defimedia",
         "url": "https://defimedia.info/crise-de-leau-le-repit-depend-des-pluies-de-decembre",
         "published": "2026-11-27",
+        "date_basis": "stated"
+      },
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/crise-de-leau-cinq-reservoirs-pourraient-ne-plus-etre-exploitables-dici-au-20-janvier",
+        "published": "2026-11-29",
+        "date_basis": "stated",
+        "total_percent": 25
+      }
+    ],
+    "check": {
+      "reservoirs_reported": 3,
+      "computed_total_percent": null,
+      "reported_total_percent": 25,
+      "diff": null,
+      "sources_agree": null
+    },
+    "verified": false
+  },
+  {
+    "date": "2026-11-29",
+    "date_basis": "stated",
+    "reservoirs": {
+      "mare-aux-vacoas": {
+        "percent": 60
+      }
+    },
+    "sources": [
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/crise-de-leau-la-cwa-se-prepare-reduire-davantage-les-heures-de-distribution",
+        "published": "2026-11-29",
         "date_basis": "stated"
       }
     ],
