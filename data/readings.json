@@ -6549,5 +6549,30 @@
       "sources_agree": null
     },
     "verified": false
+  },
+  {
+    "date": "2026-11-30",
+    "date_basis": "published",
+    "reservoirs": {
+      "mare-aux-vacoas": {
+        "percent": 20
+      }
+    },
+    "sources": [
+      {
+        "name": "Le Mauricien",
+        "url": "https://www.lemauricien.com/actualites/societe/secheresse-la-cwa-envisage-de-durcir-davantage-les-restrictions-deau/724430/",
+        "published": "2026-11-30",
+        "date_basis": "published"
+      }
+    ],
+    "check": {
+      "reservoirs_reported": 1,
+      "computed_total_percent": null,
+      "reported_total_percent": null,
+      "diff": null,
+      "sources_agree": null
+    },
+    "verified": false
   }
 ]
