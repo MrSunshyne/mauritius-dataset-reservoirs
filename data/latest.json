@@ -54,11 +54,11 @@
       "notes": "Built 2012–2017, fed mainly by River Terre Rouge and River Cascade. Supplies Port Louis and the lower Plaines Wilhems (Quatre Bornes, Rose Hill, Stanley, Beau Bassin, Coromandel).",
       "source": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx",
       "osm": "https://www.openstreetmap.org/way/507755283",
-      "percent": 45.1,
-      "volume_mm3": 6.66,
-      "last_year_percent": 78.7,
+      "percent": 43,
+      "volume_mm3": 6.35,
+      "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-11-27"
+      "as_of": "2026-12-03"
     },
     {
       "id": "la-ferme",
@@ -72,11 +72,11 @@
       "notes": "At Bambous, built 1914–1918. Fed by the Trianon–Grosses Roches and La Fenêtre feeder canals. Used for irrigation, so its level is usually the lowest of the seven.",
       "source": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx",
       "osm": "https://www.openstreetmap.org/way/158605915",
-      "percent": 26.6,
-      "volume_mm3": 3.06,
+      "percent": 27,
+      "volume_mm3": 3.11,
       "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-11-27"
+      "as_of": "2026-12-03"
     },
     {
       "id": "mare-longue",
@@ -134,6 +134,12 @@
     }
   ],
   "sources": [
+    {
+      "name": "Defimedia",
+      "url": "https://defimedia.info/reservoirs-le-taux-de-remplissage-chute-43",
+      "published": "2026-12-04",
+      "date_basis": "stated"
+    },
     {
       "name": "ION News",
       "url": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/",

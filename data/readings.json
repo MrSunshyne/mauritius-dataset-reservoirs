@@ -6582,6 +6582,14 @@
       "percent": 42.9,
       "volume_mm3": 39.58
     },
+    "reservoirs": {
+      "bagatelle": {
+        "percent": 43
+      },
+      "la-ferme": {
+        "percent": 27
+      }
+    },
     "last_year": {
       "total": {
         "percent": 67.2,
@@ -6589,6 +6597,12 @@
       }
     },
     "sources": [
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/reservoirs-le-taux-de-remplissage-chute-43",
+        "published": "2026-12-04",
+        "date_basis": "stated"
+      },
       {
         "name": "ION News",
         "url": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/",
@@ -6598,7 +6612,7 @@
       }
     ],
     "check": {
-      "reservoirs_reported": 0,
+      "reservoirs_reported": 2,
       "computed_total_percent": null,
       "reported_total_percent": 42.9,
       "diff": null,
