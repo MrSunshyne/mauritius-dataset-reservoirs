@@ -1,8 +1,9 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-03",
   "total": {
-    "percent": 25,
-    "as_of": "2026-11-27"
+    "percent": 42.9,
+    "volume_mm3": 39.58,
+    "as_of": "2026-12-03"
   },
   "reservoirs": [
     {
@@ -134,10 +135,11 @@
   ],
   "sources": [
     {
-      "name": "Le Mauricien",
-      "url": "https://www.lemauricien.com/actualites/societe/secheresse-la-cwa-envisage-de-durcir-davantage-les-restrictions-deau/724430/",
-      "published": "2026-11-30",
-      "date_basis": "published"
+      "name": "ION News",
+      "url": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/",
+      "published": "2026-12-04",
+      "date_basis": "stated",
+      "total_percent": 42.9
     }
   ],
   "verified": false
