@@ -6583,11 +6583,17 @@
       "volume_mm3": 39.58
     },
     "reservoirs": {
+      "mare-aux-vacoas": {
+        "percent": 30.9
+      },
       "bagatelle": {
         "percent": 43
       },
       "la-ferme": {
         "percent": 27
+      },
+      "la-nicoliere": {
+        "percent": 48.9
       }
     },
     "last_year": {
@@ -6607,6 +6613,45 @@
         "name": "ION News",
         "url": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/",
         "published": "2026-12-04",
+        "date_basis": "stated",
+        "total_percent": 42.9
+      },
+      {
+        "name": "Le Mauricien",
+        "url": "https://www.lemauricien.com/actualites/crise-de-leau-cinq-forages-pour-renforcer-lapprovisionnement-en-decembre/724899/",
+        "published": "2026-12-05",
+        "date_basis": "stated",
+        "total_percent": 42.9
+      }
+    ],
+    "check": {
+      "reservoirs_reported": 4,
+      "computed_total_percent": null,
+      "reported_total_percent": 42.9,
+      "diff": null,
+      "sources_agree": true
+    },
+    "verified": false
+  },
+  {
+    "date": "2026-12-04",
+    "date_basis": "stated",
+    "total": {
+      "percent": 42.9
+    },
+    "reservoirs": {
+      "mare-aux-vacoas": {
+        "percent": 30.9
+      },
+      "la-nicoliere": {
+        "percent": 48.9
+      }
+    },
+    "sources": [
+      {
+        "name": "ION News",
+        "url": "https://ionnews.mu/approvisionnement-en-eau-reservoirs-a-429-et-nouveaux-forages/",
+        "published": "2026-12-05",
         "date_basis": "stated",
         "total_percent": 42.9
       }
