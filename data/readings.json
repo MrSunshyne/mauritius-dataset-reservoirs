@@ -6552,10 +6552,43 @@
   },
   {
     "date": "2026-11-30",
-    "date_basis": "published",
+    "date_basis": "stated",
+    "total": {
+      "percent": 42.9,
+      "volume_mm3": 39.59
+    },
     "reservoirs": {
       "mare-aux-vacoas": {
         "percent": 20
+      },
+      "bagatelle": {
+        "percent": 76.7
+      },
+      "la-ferme": {
+        "percent": 49.4
+      },
+      "la-nicoliere": {
+        "percent": 47.9
+      }
+    },
+    "last_year": {
+      "total": {
+        "percent": 66.8
+      },
+      "reservoirs": {
+        "mare-aux-vacoas": {
+          "percent": 65.4
+        },
+        "bagatelle": {
+          "percent": 76.7
+        }
+      }
+    },
+    "average": {
+      "reservoirs": {
+        "bagatelle": {
+          "percent": 92
+        }
       }
     },
     "sources": [
@@ -6564,12 +6597,19 @@
         "url": "https://www.lemauricien.com/actualites/societe/secheresse-la-cwa-envisage-de-durcir-davantage-les-restrictions-deau/724430/",
         "published": "2026-11-30",
         "date_basis": "published"
+      },
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/eau-point-de-repit-pour-nos-reservoirs-malgre-les-recentes-pluies",
+        "published": "2026-12-05",
+        "date_basis": "stated",
+        "total_percent": 42.9
       }
     ],
     "check": {
-      "reservoirs_reported": 1,
+      "reservoirs_reported": 4,
       "computed_total_percent": null,
-      "reported_total_percent": null,
+      "reported_total_percent": 42.9,
       "diff": null,
       "sources_agree": null
     },
