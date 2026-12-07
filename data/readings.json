@@ -6704,5 +6704,33 @@
       "sources_agree": null
     },
     "verified": false
+  },
+  {
+    "date": "2026-12-06",
+    "date_basis": "stated",
+    "reservoirs": {
+      "bagatelle": {
+        "percent": 43
+      },
+      "la-ferme": {
+        "percent": 27
+      }
+    },
+    "sources": [
+      {
+        "name": "Le Mauricien",
+        "url": "https://www.lemauricien.com/actualites/societe/reservoirs-le-taux-de-remplissage-chute-a-43/724983/",
+        "published": "2026-12-07",
+        "date_basis": "stated"
+      }
+    ],
+    "check": {
+      "reservoirs_reported": 2,
+      "computed_total_percent": null,
+      "reported_total_percent": null,
+      "diff": null,
+      "sources_agree": null
+    },
+    "verified": false
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-06",
   "total": {
     "percent": 42.9,
     "as_of": "2026-12-04"
@@ -57,7 +57,7 @@
       "volume_mm3": 6.35,
       "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-06"
     },
     {
       "id": "la-ferme",
@@ -75,7 +75,7 @@
       "volume_mm3": 3.11,
       "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-06"
     },
     {
       "id": "mare-longue",
@@ -134,11 +134,10 @@
   ],
   "sources": [
     {
-      "name": "ION News",
-      "url": "https://ionnews.mu/approvisionnement-en-eau-reservoirs-a-429-et-nouveaux-forages/",
-      "published": "2026-12-05",
-      "date_basis": "stated",
-      "total_percent": 42.9
+      "name": "Le Mauricien",
+      "url": "https://www.lemauricien.com/actualites/societe/reservoirs-le-taux-de-remplissage-chute-a-43/724983/",
+      "published": "2026-12-07",
+      "date_basis": "stated"
     }
   ],
   "verified": false
