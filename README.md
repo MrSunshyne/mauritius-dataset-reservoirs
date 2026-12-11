@@ -1,5 +1,7 @@
 # Mauritius Reservoirs Dataset
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=mauritius-reservoirs)
+
 How full the seven main reservoirs of Mauritius are, as JSON. Each entry is a bulletin from the Water Resources Commission (WRC), with the fill level of each reservoir and of all seven together, often the same date last year and the long-term average, and the articles it was taken from.
 
 The data goes back to January 2024. A GitHub Action looks for new bulletins at 07:00 and 15:00 UTC every day. GitHub's own schedule fires hours late or not at all, so a Cloudflare Worker starts the workflow at those times instead ([data.ramgolam.com's `trigger/`](https://github.com/MrSunshyne/data.ramgolam.com/tree/main/trigger), shared with the other datasets).
