@@ -89,11 +89,11 @@
       "notes": "Fed mainly by River des Aigrettes. Since October 2011 its water is diverted to the La Marie treatment plant for domestic supply.",
       "source": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx",
       "osm": "https://www.openstreetmap.org/way/461155021",
-      "percent": 70.2,
-      "volume_mm3": 4.41,
-      "last_year_percent": 86.1,
+      "percent": 61,
+      "volume_mm3": 3.83,
+      "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-11-03"
+      "as_of": "2026-12-04"
     },
     {
       "id": "la-nicoliere",
