@@ -6787,5 +6787,34 @@
       "sources_agree": null
     },
     "verified": false
+  },
+  {
+    "date": "2026-12-17",
+    "date_basis": "stated",
+    "total": {
+      "percent": 42.3
+    },
+    "reservoirs": {
+      "mare-aux-vacoas": {
+        "percent": 30.7
+      }
+    },
+    "sources": [
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/eau-le-taux-de-remplissage-global-des-reservoirs-setablit-423",
+        "published": "2026-12-18",
+        "date_basis": "stated",
+        "total_percent": 42.3
+      }
+    ],
+    "check": {
+      "reservoirs_reported": 1,
+      "computed_total_percent": null,
+      "reported_total_percent": 42.3,
+      "diff": null,
+      "sources_agree": null
+    },
+    "verified": false
   }
 ]
