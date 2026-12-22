@@ -6816,5 +6816,36 @@
       "sources_agree": null
     },
     "verified": false
+  },
+  {
+    "date": "2026-12-22",
+    "date_basis": "stated",
+    "reservoirs": {
+      "mare-aux-vacoas": {
+        "percent": 56
+      }
+    },
+    "sources": [
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/pertes-deau-le-rapport-singapourien-ouvre-la-voie-aux-premieres-mesures",
+        "published": "2026-12-22",
+        "date_basis": "stated"
+      },
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/reserves-deau-mare-aux-vacoas-seulement-30-de-sa-capacite",
+        "published": "2026-12-22",
+        "date_basis": "published"
+      }
+    ],
+    "check": {
+      "reservoirs_reported": 1,
+      "computed_total_percent": null,
+      "reported_total_percent": null,
+      "diff": null,
+      "sources_agree": null
+    },
+    "verified": false
   }
 ]
