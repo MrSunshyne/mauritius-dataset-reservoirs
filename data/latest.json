@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "total": {
-    "percent": 42.3,
-    "as_of": "2026-12-17"
+    "percent": 41.1,
+    "as_of": "2026-12-23"
   },
   "reservoirs": [
     {
@@ -17,11 +17,11 @@
       "notes": "Largest reservoir in Mauritius, south of Curepipe. Supplies the upper Plaines Wilhems and Moka. Dam raised several times (1892, 1915, 1928, 1961); gross storage of 25.89 Mm³ set by the 1996 hydrographic survey. Fed by the Tatamaka, Parc aux Cerfs and Pradier canals and the Arnaud diversion.",
       "source": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx",
       "osm": "https://www.openstreetmap.org/way/22882588",
-      "percent": 56,
-      "volume_mm3": 14.5,
+      "percent": 20,
+      "volume_mm3": 5.18,
       "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "id": "midlands",
@@ -53,11 +53,11 @@
       "notes": "Built 2012–2017, fed mainly by River Terre Rouge and River Cascade. Supplies Port Louis and the lower Plaines Wilhems (Quatre Bornes, Rose Hill, Stanley, Beau Bassin, Coromandel).",
       "source": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx",
       "osm": "https://www.openstreetmap.org/way/507755283",
-      "percent": 43,
-      "volume_mm3": 6.35,
+      "percent": 39.5,
+      "volume_mm3": 5.83,
       "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-23"
     },
     {
       "id": "la-ferme",
@@ -71,11 +71,11 @@
       "notes": "At Bambous, built 1914–1918. Fed by the Trianon–Grosses Roches and La Fenêtre feeder canals. Used for irrigation, so its level is usually the lowest of the seven.",
       "source": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx",
       "osm": "https://www.openstreetmap.org/way/158605915",
-      "percent": 27,
-      "volume_mm3": 3.11,
+      "percent": 23.7,
+      "volume_mm3": 2.73,
       "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-23"
     },
     {
       "id": "mare-longue",
@@ -135,21 +135,10 @@
   "sources": [
     {
       "name": "Defimedia",
-      "url": "https://defimedia.info/pertes-deau-le-rapport-singapourien-ouvre-la-voie-aux-premieres-mesures",
-      "published": "2026-12-22",
-      "date_basis": "stated"
-    },
-    {
-      "name": "Defimedia",
-      "url": "https://defimedia.info/reserves-deau-mare-aux-vacoas-seulement-30-de-sa-capacite",
-      "published": "2026-12-22",
-      "date_basis": "published"
-    },
-    {
-      "name": "Defimedia",
-      "url": "https://defimedia.info/secheresse-maurice-navin-ramgoolam-sadressera-la-nation-20-h",
-      "published": "2026-12-22",
-      "date_basis": "published"
+      "url": "https://defimedia.info/reservoirs-la-ferme-pourrait-atteindre-le-seuil-critique-des-debut-janvier",
+      "published": "2026-12-23",
+      "date_basis": "stated",
+      "total_percent": 41.1
     }
   ],
   "verified": false
