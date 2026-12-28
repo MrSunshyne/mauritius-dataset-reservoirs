@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "total": {
-    "percent": 40.4,
-    "volume_mm3": 37.29,
-    "as_of": "2026-12-24"
+    "percent": 39.2,
+    "volume_mm3": 36.14,
+    "as_of": "2026-12-28"
   },
   "reservoirs": [
     {
@@ -54,11 +54,11 @@
       "notes": "Built 2012–2017, fed mainly by River Terre Rouge and River Cascade. Supplies Port Louis and the lower Plaines Wilhems (Quatre Bornes, Rose Hill, Stanley, Beau Bassin, Coromandel).",
       "source": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx",
       "osm": "https://www.openstreetmap.org/way/507755283",
-      "percent": 39.5,
-      "volume_mm3": 5.83,
+      "percent": 37.2,
+      "volume_mm3": 5.49,
       "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-12-23"
+      "as_of": "2026-12-28"
     },
     {
       "id": "la-ferme",
@@ -72,11 +72,11 @@
       "notes": "At Bambous, built 1914–1918. Fed by the Trianon–Grosses Roches and La Fenêtre feeder canals. Used for irrigation, so its level is usually the lowest of the seven.",
       "source": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx",
       "osm": "https://www.openstreetmap.org/way/158605915",
-      "percent": 23.7,
-      "volume_mm3": 2.73,
+      "percent": 23,
+      "volume_mm3": 2.65,
       "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-12-23"
+      "as_of": "2026-12-28"
     },
     {
       "id": "mare-longue",
@@ -90,11 +90,11 @@
       "notes": "Fed mainly by River des Aigrettes. Since October 2011 its water is diverted to the La Marie treatment plant for domestic supply.",
       "source": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx",
       "osm": "https://www.openstreetmap.org/way/461155021",
-      "percent": 61,
-      "volume_mm3": 3.83,
+      "percent": 56.2,
+      "volume_mm3": 3.53,
       "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-28"
     },
     {
       "id": "la-nicoliere",
@@ -108,11 +108,11 @@
       "notes": "Built across Rivière du Rempart near Grande Rosalie. Main source for the northern districts and part of Port Louis; topped up from Midlands Dam through the La Nicolière Feeder Canal.",
       "source": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx",
       "osm": "https://www.openstreetmap.org/way/22907630",
-      "percent": 48.9,
-      "volume_mm3": 2.57,
+      "percent": 47,
+      "volume_mm3": 2.47,
       "last_year_percent": null,
       "average_percent": null,
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-28"
     },
     {
       "id": "piton-du-milieu",
@@ -135,10 +135,11 @@
   ],
   "sources": [
     {
-      "name": "Defimedia",
-      "url": "https://defimedia.info/secheresse-le-reservoir-de-mare-aux-vacoas-passe-295",
-      "published": "2026-12-25",
-      "date_basis": "stated"
+      "name": "ION News",
+      "url": "https://ionnews.mu/reservoirs-le-taux-de-remplissage-chute-a-392-mare-aux-vacoas-a-289/",
+      "published": "2026-12-28",
+      "date_basis": "stated",
+      "total_percent": 39.2
     }
   ],
   "verified": false
