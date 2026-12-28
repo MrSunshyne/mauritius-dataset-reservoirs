@@ -6823,6 +6823,12 @@
     "reservoirs": {
       "mare-aux-vacoas": {
         "percent": 56
+      },
+      "bagatelle": {
+        "percent": 39.5
+      },
+      "la-ferme": {
+        "percent": 23.7
       }
     },
     "sources": [
@@ -6843,10 +6849,16 @@
         "url": "https://defimedia.info/secheresse-maurice-navin-ramgoolam-sadressera-la-nation-20-h",
         "published": "2026-12-22",
         "date_basis": "published"
+      },
+      {
+        "name": "Le Mauricien",
+        "url": "https://www.lemauricien.com/actualites/societe/secheresse-chaleur-et-coupures-de-courant-a-maurice-et-dans-locean-indien-lile-etouffe-les-reserves-sepuisent/726704/",
+        "published": "2026-12-28",
+        "date_basis": "stated"
       }
     ],
     "check": {
-      "reservoirs_reported": 1,
+      "reservoirs_reported": 3,
       "computed_total_percent": null,
       "reported_total_percent": null,
       "diff": null,
@@ -6901,6 +6913,11 @@
       "percent": 40.4,
       "volume_mm3": 37.29
     },
+    "reservoirs": {
+      "mare-aux-vacoas": {
+        "percent": 29.5
+      }
+    },
     "last_year": {
       "total": {
         "percent": 65.8
@@ -6918,14 +6935,21 @@
         "published": "2026-12-25",
         "date_basis": "stated",
         "total_percent": 40.4
+      },
+      {
+        "name": "Le Mauricien",
+        "url": "https://www.lemauricien.com/actualites/societe/secheresse-chaleur-et-coupures-de-courant-a-maurice-et-dans-locean-indien-lile-etouffe-les-reserves-sepuisent/726704/",
+        "published": "2026-12-28",
+        "date_basis": "stated",
+        "total_percent": 40.4
       }
     ],
     "check": {
-      "reservoirs_reported": 0,
+      "reservoirs_reported": 1,
       "computed_total_percent": null,
       "reported_total_percent": 40.4,
       "diff": null,
-      "sources_agree": null
+      "sources_agree": true
     },
     "verified": false
   },
