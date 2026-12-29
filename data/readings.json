@@ -6942,6 +6942,12 @@
         "published": "2026-12-28",
         "date_basis": "stated",
         "total_percent": 40.4
+      },
+      {
+        "name": "Le Mauricien",
+        "url": "https://www.lemauricien.com/actualites/societe/reservoirs-39-au-global-lhypothese-dun-remake-de-2022-se-precise/726767/",
+        "published": "2026-12-29",
+        "date_basis": "stated"
       }
     ],
     "check": {
@@ -6993,6 +6999,10 @@
       "volume_mm3": 36.14
     },
     "reservoirs": {
+      "mare-aux-vacoas": {
+        "percent": 28.85,
+        "volume_mm3": 7.47
+      },
       "bagatelle": {
         "percent": 37.2
       },
@@ -7011,6 +7021,12 @@
       "total": {
         "percent": 64.9,
         "volume_mm3": 59.85
+      },
+      "reservoirs": {
+        "mare-aux-vacoas": {
+          "percent": 62.8,
+          "volume_mm3": 16.26
+        }
       }
     },
     "average": {
@@ -7032,10 +7048,16 @@
         "published": "2026-12-28",
         "date_basis": "stated",
         "total_percent": 39.2
+      },
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/eau-potable-mare-aux-vacoas-plonge-sous-les-30",
+        "published": "2026-12-29",
+        "date_basis": "stated"
       }
     ],
     "check": {
-      "reservoirs_reported": 4,
+      "reservoirs_reported": 5,
       "computed_total_percent": null,
       "reported_total_percent": 39.2,
       "diff": null,
