@@ -7120,6 +7120,13 @@
         "published": "2026-12-29",
         "date_basis": "stated",
         "total_percent": 38.9
+      },
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/crise-hydrique-la-situation-des-reservoirs-ravive-les-craintes-de-2022",
+        "published": "2026-12-30",
+        "date_basis": "stated",
+        "total_percent": 38.9
       }
     ],
     "check": {
@@ -7127,7 +7134,7 @@
       "computed_total_percent": 38.85,
       "reported_total_percent": 38.9,
       "diff": -0.05,
-      "sources_agree": null
+      "sources_agree": true
     },
     "verified": true
   }
