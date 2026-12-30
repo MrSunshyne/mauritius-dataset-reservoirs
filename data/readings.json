@@ -7060,6 +7060,13 @@
         "url": "https://defimedia.info/penurie-deau-quand-les-nuits-se-passent-remplir-des-seaux",
         "published": "2026-12-29",
         "date_basis": "stated"
+      },
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/reserves-deau-en-baisse-une-reunion-de-crise-au-ministere-de-lenergie",
+        "published": "2026-12-30",
+        "date_basis": "stated",
+        "total_percent": 39.2
       }
     ],
     "check": {
@@ -7067,7 +7074,7 @@
       "computed_total_percent": null,
       "reported_total_percent": 39.2,
       "diff": null,
-      "sources_agree": null
+      "sources_agree": true
     },
     "verified": false
   },
@@ -7137,5 +7144,34 @@
       "sources_agree": true
     },
     "verified": true
+  },
+  {
+    "date": "2026-12-30",
+    "date_basis": "stated",
+    "total": {
+      "percent": 38.5
+    },
+    "last_year": {
+      "total": {
+        "percent": 65
+      }
+    },
+    "sources": [
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/crise-de-leau-sept-heures-de-distribution-un-jour-sur-deux-des-le-4-janvier-des-regions-du-sud-et-de",
+        "published": "2026-12-30",
+        "date_basis": "stated",
+        "total_percent": 38.5
+      }
+    ],
+    "check": {
+      "reservoirs_reported": 0,
+      "computed_total_percent": null,
+      "reported_total_percent": 38.5,
+      "diff": null,
+      "sources_agree": null
+    },
+    "verified": false
   }
 ]
