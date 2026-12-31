@@ -6818,6 +6818,45 @@
     "verified": false
   },
   {
+    "date": "2026-12-21",
+    "date_basis": "stated",
+    "total": {
+      "percent": 41.5
+    },
+    "reservoirs": {
+      "mare-aux-vacoas": {
+        "percent": 28.5
+      },
+      "la-ferme": {
+        "percent": 22.6
+      }
+    },
+    "last_year": {
+      "reservoirs": {
+        "mare-aux-vacoas": {
+          "percent": 65
+        }
+      }
+    },
+    "sources": [
+      {
+        "name": "Defimedia",
+        "url": "https://defimedia.info/reserves-deau-la-ferme-et-mare-aux-vacoas-se-rapprochent-du-seuil-critique",
+        "published": "2026-12-31",
+        "date_basis": "stated",
+        "total_percent": 41.5
+      }
+    ],
+    "check": {
+      "reservoirs_reported": 2,
+      "computed_total_percent": null,
+      "reported_total_percent": 41.5,
+      "diff": null,
+      "sources_agree": null
+    },
+    "verified": false
+  },
+  {
     "date": "2026-12-22",
     "date_basis": "stated",
     "reservoirs": {
